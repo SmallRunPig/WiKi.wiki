@@ -1,1 +1,1 @@
-Welcome to the WiKi wiki!
+Welcome to the WiKi!
